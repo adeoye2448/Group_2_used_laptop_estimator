@@ -1,0 +1,5 @@
+streamlit  - helps visualize the price estimator for people to use
+pandas
+numpy
+scikit-learn
+joblib
